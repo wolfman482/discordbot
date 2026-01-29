@@ -1,0 +1,8 @@
+.venv/
+myfirstproject312/
+myfirstproject39/
+__pycache__/
+*.pyc
+.env
+node_modules/
+discord-selfbot/
